@@ -1,3 +1,5 @@
+# Generative Search System for Insurance Policy Documents Using LlamaIndex 
+                    
 ## Overview
 This project demonstrates the development of a Retrieval-Augmented Generation (RAG) system that can intelligently answer queries from insurance policy documents. Using LlamaIndex as the retrieval framework and OpenAI models for generation, this system transforms unstructured PDF content into a searchable, conversational knowledge base.
 
